@@ -1,0 +1,6 @@
+Key Insights:
+
+- Females survived more than males
+- Higher class = higher survival
+- Children had priority
+- Best survival: Female + 1st class
